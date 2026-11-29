@@ -1,3 +1,5 @@
+/* ABOUT */
+
 #about {
   color: var(--text-color-white);
   text-align: left;
@@ -10,7 +12,7 @@
   border-radius: 0;
   box-sizing: border-box;
   padding: 24px;
-  gap: 2rem; /* houd dit redelijk klein */
+  gap: 2rem;
 }
 
 @media (max-width: 768px) {
@@ -39,7 +41,7 @@
 }
 
 .about-text {
-  width: 40%; /* tekst neemt ongeveer 2/3 */
+  width: 40%; 
 }
 
 @media (max-width: 768px) {
@@ -51,6 +53,10 @@
 .about-text p {
     font-size: 1.15rem;
 }
+
+
+/* WAAROM */
+
 #waarom {
     color: var(--text-color-white);
     padding: 24px;
@@ -148,6 +154,8 @@
     }
 }
 
+/* EASA */
+
 #EASA {
     width: 100%;
     display: flex;
@@ -224,10 +232,163 @@
     }
 }
 
-#EASA-title {
+/* FPV */
+
+#FPV {
+    width: 100%;
     display: flex;
+    justify-self: center;
+    align-items: center;
+    align-self: center;
     justify-content: center;
 }
+
+#FPV-content {
+    color: var(--text-color-white);
+    text-align: left;
+    min-height: 60vh;
+    width: 95vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0;
+    box-sizing: border-box;
+    padding: 24px;
+}
+
+.FPV-text {
+    flex: 1;
+    min-width: 0;
+    max-width: 40vw;
+}
+
+.FPV-text p {
+    font-size: 1.15rem;
+}
+
+#FPV-images {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    max-width: 45%;
+}
+
+.FPV-img {
+    width: 30vw;
+    height: auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    #FPV-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .FPV-text {
+        max-width: 80vw;
+        flex: none;
+    }
+
+    #FPV-images {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .FPV-img {
+        width: 80vw;
+        max-width: 80vw;
+    }
+}
+
+
+
+
+/* Interieur */
+
+#Interieur {
+    width: 100%;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+}
+
+#Interieur-content {
+    text-align: left;
+    color: var(--text-color-white);
+    min-height: 60vh;
+    width: 95vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0;
+    box-sizing: border-box;
+    padding: 24px;
+}
+
+.Interieur-text {
+    flex: 1;
+    min-width: 0;
+    max-width: 40vw;
+}
+
+.Interieur-text p {
+    font-size: 1.15rem;
+}
+
+#Interieur-images {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    max-width: 45%;
+}
+
+.Interieur-img {
+    width: 30vw;
+    height: auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    #Interieur-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .Interieur-text {
+        max-width: 80vw;
+        flex: none;
+    }
+
+    #Interieur-images {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Interieur-img {
+        width: 80vw;
+        max-width: 80vw;
+    }
+}
+
 
 #services {
     color: var(--text-color-white);
