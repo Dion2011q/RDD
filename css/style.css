@@ -317,6 +317,13 @@ footer {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
 }
 
+.footer-content-left {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+
 .social-media ul {
     color: var(--text-color-white);
     padding: 0px;
